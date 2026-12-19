@@ -3,151 +3,212 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>বেদুইন'স ফার্ম — নিরাপদ ও খাঁটি দেশীয় খাবার</title>
-<meta name="description" content="বেদুইন'স ফার্ম — নিরাপদ ও খাঁটি দেশীয় খাবার। আম, মাংস, চাল ও ডাল। আপনার খুশি আমাদের পুঁজি।">
+<title>বেদুইন'স ফার্ম - নিরাপদ ও খাঁটি দেশীয় খাবার</title>
+<meta name="description" content="নিরাপদ ও খাঁটি দেশীয় খাবারের বিশ্বস্ত ঠিকানা — বেদুইন'স ফার্ম।">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#faf6ec;--ink:#123324;--green:#14532d;--green2:#1b6b3a;--gold:#c89b3c;--card:#fffdf7;--line:#e7ddc6}
+:root{--green:#16a34a;--deep:#14532d;--deep2:#166534;--mint:#6ee7b7;--amber:#f59e0b;--amber2:#fbbf24;--ink:#1e293b;--grey:#64748b;--cream:#fffbeb;--line:#e2e8f0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Hind Siliguri',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+body{font-family:'Hind Siliguri',sans-serif;color:var(--ink);line-height:1.75;background:#fff}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:rgba(250,246,236,.94);border-bottom:1px solid var(--line);z-index:10}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.logo{font-size:24px;font-weight:700;color:var(--green)}
-.logo span{color:var(--gold)}
-.menu{display:flex;gap:22px;font-weight:500}
-.menu a:hover{color:var(--green2)}
-.btn{display:inline-block;background:var(--green);color:#fff;padding:12px 26px;border-radius:999px;font-weight:600}
-.btn.light{background:#fff;color:var(--green);border:2px solid var(--green)}
-.btn:hover{background:var(--green2);color:#fff}
-.hero{padding:72px 0 56px;text-align:center}
-.eyebrow{letter-spacing:3px;font-size:13px;color:var(--gold);font-weight:700;text-transform:uppercase}
-h1{font-size:clamp(38px,7vw,64px);line-height:1.25;color:var(--green);margin:14px 0}
-.hero p{max-width:640px;margin:0 auto 28px;font-size:19px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:20}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{width:46px;height:46px;border-radius:12px;background:var(--green);display:flex;align-items:center;justify-content:center;font-size:24px}
+.brand b{font-size:22px;color:var(--deep);display:block;line-height:1.3}
+.brand small{color:var(--grey);font-size:12.5px}
+.menu{display:flex;gap:26px;font-weight:500}
+.menu a:hover{color:var(--green)}
+.btn{display:inline-block;padding:12px 28px;border-radius:12px;font-weight:700}
+.btn.green{background:var(--green);color:#fff}
+.btn.amber{background:linear-gradient(135deg,var(--amber2),var(--amber));color:#1c1005}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.hero{background:radial-gradient(rgba(255,255,255,.14) 1.5px,transparent 1.5px) 0 0/26px 26px,linear-gradient(160deg,var(--deep),var(--deep2));color:#fff;text-align:center;padding:84px 20px 64px}
+.pill{display:inline-block;border-radius:999px;padding:6px 20px;font-size:14px;font-weight:600}
+.hero .pill{background:rgba(110,231,183,.14);border:1px solid rgba(110,231,183,.5);color:#d1fae5}
+h1{font-size:clamp(36px,6.5vw,60px);font-weight:700;line-height:1.3;margin:22px 0 16px}
+h1 .mint{color:var(--mint)}
+.hero p{max-width:760px;margin:0 auto 32px;color:#e7f5ec;font-size:18.5px}
 .hero .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.stats{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:44px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 30px;min-width:170px}
-.stat b{display:block;font-size:30px;color:var(--green)}
-section{padding:56px 0}
-h2{font-size:clamp(28px,4.5vw,40px);color:var(--green);text-align:center;margin-bottom:8px}
-.sub{text-align:center;max-width:620px;margin:0 auto 36px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 26px;text-align:center}
-.card .ic{font-size:52px;line-height:1}
-.card h3{font-size:24px;color:var(--green);margin:14px 0 6px}
-.steps{counter-reset:s}
-.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 26px}
-.step b.num{display:inline-flex;width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;align-items:center;justify-content:center;font-size:20px;margin-bottom:12px}
-.step h3{color:var(--green);font-size:21px;margin-bottom:6px}
-.story{background:var(--green);color:#f3eedd;border-radius:28px;padding:52px 36px;text-align:center}
-.story h2{color:#fff}
-.story p{max-width:720px;margin:0 auto 14px;font-size:18px}
-.values{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
-.values span{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 22px;font-weight:600}
-details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 24px;margin-bottom:14px}
-summary{font-weight:600;font-size:18px;color:var(--green);cursor:pointer}
-details p{margin-top:8px}
-.contact{text-align:center}
-.contact .box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px 28px;max-width:680px;margin:0 auto}
-.contact p{font-size:18px;margin-bottom:8px}
-footer{background:var(--ink);color:#d8e2d5;text-align:center;padding:30px 20px}
-@media(max-width:640px){.menu{display:none}.hero{padding:48px 0 40px}}
+.stats{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.25);margin:48px auto 0;padding-top:34px;max-width:900px}
+.stat{min-width:170px}
+.stat b{display:block;font-size:34px;color:var(--amber2)}
+.stat span{color:#d9ecdf;font-size:15px}
+section{padding:72px 0}
+section.cream{background:var(--cream)}
+section.grey{background:#f8fafc}
+.pill.soft{background:#d1fae5;color:var(--deep2)}
+.center{text-align:center}
+h2{font-size:clamp(28px,4.5vw,40px);font-weight:700;line-height:1.35;margin:16px 0 12px}
+.sub{color:var(--grey);max-width:680px;margin:0 auto 42px;font-size:17.5px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.about .imgwrap{position:relative}
+.about .bg{position:absolute;inset:0;background:#d1fae5;border-radius:24px;transform:rotate(-2.5deg)}
+.about .img{position:relative;height:400px;border-radius:24px;background:linear-gradient(150deg,#bbf7d0,#4ade80 55%,#166534);display:flex;align-items:center;justify-content:center;font-size:110px}
+.caption{position:absolute;left:22px;bottom:-22px;background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(15,23,42,.16);padding:14px 24px}
+.caption b{color:var(--deep);font-size:19px;display:block;line-height:1.4}
+.caption span{color:var(--grey);font-size:14px}
+.about p{color:var(--grey);margin-bottom:18px;font-size:17px}
+.checks{list-style:none;margin-bottom:20px}
+.checks li{padding:6px 0;font-weight:500}
+.checks li::before{content:"✓ ";color:var(--green);font-weight:700}
+.link{color:var(--green);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(15,23,42,.08)}
+.card .top{height:190px;position:relative;display:flex;align-items:center;justify-content:center;font-size:84px}
+.top.mango{background:linear-gradient(150deg,#fde68a,#f59e0b)}
+.top.farm{background:linear-gradient(150deg,#bbf7d0,#22c55e)}
+.top.grain{background:linear-gradient(150deg,#fef3c7,#d97706)}
+.badge{position:absolute;top:16px;left:16px;background:rgba(255,255,255,.92);color:var(--deep);border-radius:999px;padding:4px 16px;font-size:13.5px;font-weight:700}
+.card .body{padding:26px}
+.card h3{font-size:23px;margin-bottom:8px}
+.card p{color:var(--grey);margin-bottom:14px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px 28px;text-align:center}
+.feat .ic{width:74px;height:74px;margin:0 auto 18px;border-radius:50%;background:#ecfdf5;display:flex;align-items:center;justify-content:center;font-size:36px}
+.feat h3{font-size:22px;margin-bottom:10px}
+.feat p{color:var(--grey)}
+.faq{background:#fff;border-radius:18px;padding:26px 30px;margin-bottom:18px;box-shadow:0 6px 20px rgba(15,23,42,.05)}
+.faq h3{font-size:20px;color:var(--deep);margin-bottom:8px}
+.faq p{color:var(--grey)}
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:start}
+.info{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin-bottom:18px;display:flex;gap:18px;align-items:center}
+.info .ic{font-size:30px}
+.info b{display:block;font-size:18px}
+.info span{color:var(--grey)}
+.form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px;box-shadow:0 12px 32px rgba(15,23,42,.07)}
+.form h3{font-size:24px;margin-bottom:20px}
+label{display:block;font-weight:600;margin:16px 0 6px}
+input,select,textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px 16px;font-family:inherit;font-size:16px}
+textarea{min-height:110px;resize:vertical}
+.form .btn{width:100%;border:none;cursor:pointer;font-family:inherit;font-size:17px;margin-top:22px}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:48px 20px 34px}
+footer .logo{color:#fff;font-size:24px;font-weight:700}
+footer a{color:var(--mint);font-weight:600}
+footer p{margin:8px 0}
+@media(max-width:860px){.menu{display:none}.about,.contact{grid-template-columns:1fr}.about .img{height:300px}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
-<a class="logo" href="#">বেদুইন<span>'স</span> ফার্ম</a>
-<div class="menu">
-<a href="#products">পণ্য</a><a href="#order">অর্ডার</a><a href="#story">আমাদের কথা</a><a href="#faq">প্রশ্নোত্তর</a>
-</div>
-<a class="btn" href="#contact">যোগাযোগ করুন</a>
+<a class="brand" href="#"><span class="mark">🌾</span><span><b>বেদুইন'স ফার্ম</b><small>আমরা বিশ্বাস গড়ি • আপনার খুশি আমাদের পুঁজি</small></span></a>
+<div class="menu"><a href="#about">আমাদের সম্পর্কে</a><a href="#activities">আমাদের কার্যক্রম</a><a href="#features">আমাদের বিশেষত্ব</a><a href="#faq">সাধারণ জিজ্ঞাসা</a></div>
+<a class="btn green" href="#contact">যোগাযোগ করুন</a>
 </nav></div></header>
 
-<div class="wrap">
 <div class="hero">
-<div class="eyebrow">Bedouin's Farm</div>
-<h1>আপনার খুশি<br>আমাদের পুঁজি</h1>
-<p>আমরা বিশ্বাস গড়ি নিরাপদ ও খাঁটি দেশীয় খাবারে। বাগান আর খামার থেকে সরাসরি আপনার ঘরে — মাঝখানে কেউ নেই।</p>
-<div class="btns">
-<a class="btn" href="https://wa.me/8801832921196">WhatsApp-এ অর্ডার করুন</a>
-<a class="btn light" href="tel:+8801832921196">কল করুন: ০১৮৩২-৯২১১৯৬</a>
-</div>
+<span class="pill">✨ আপনার খুশি আমাদের পুঁজি • আমরা বিশ্বাস গড়ি</span>
+<h1>নিরাপদ ও খাঁটি দেশীয় খাবারের<br><span class="mint">বিশ্বস্ত ঠিকানা</span></h1>
+<p>কোনো রকম ক্ষতিকর কেমিক্যাল ও ইন্ডাস্ট্রিয়াল ফিড ছাড়াই সম্পূর্ণ প্রাকৃতিক ও দেশীয় পদ্ধতিতে উৎপাদিত আম, মাংস এবং খাঁটি খাবার মানুষের দোরগোড়ায় পৌঁছে দেওয়াই আমাদের মূল লক্ষ্য।</p>
+<div class="btns"><a class="btn amber" href="#about">আমাদের সম্পর্কে জানুন</a><a class="btn ghost" href="#activities">আমাদের কার্যক্রম দেখুন</a></div>
 <div class="stats">
-<div class="stat"><b>৫০০+</b>সন্তুষ্ট ক্রেতা</div>
-<div class="stat"><b>১–৩ দিন</b>ডেলিভারি</div>
-<div class="stat"><b>সকাল ৮টা–রাত ৮টা</b>খোলা থাকে</div>
+<div class="stat"><b>৫ বছর+</b><span>বিশ্বস্ততার সাথে পথচলা</span></div>
+<div class="stat"><b>৫০০+</b><span>নিয়মিত সন্তুষ্ট পরিবার</span></div>
+<div class="stat"><b>১০০%</b><span>নিরাপদ ও প্রাকৃতিক উদ্যোগ</span></div>
+<div class="stat"><b>সারা দেশ</b><span>সরবরাহ ব্যবস্থা</span></div>
 </div>
 </div>
 
-<section id="products">
-<div class="eyebrow" style="text-align:center">Our Products</div>
-<h2>আমাদের পণ্য</h2>
-<p class="sub">যা নিজেরা খাই না, তা বিক্রিও করি না। প্রতিটি পণ্য নিরাপদ উৎপাদনের যত্নে তৈরি।</p>
+<section id="about"><div class="wrap"><div class="about">
+<div class="imgwrap"><div class="bg"></div><div class="img">🌿</div>
+<div class="caption"><b>কামরুজ্জামান</b><span>কৃষক ও প্রতিষ্ঠাতা, বেদুইন'স ফার্ম</span></div></div>
+<div>
+<span class="pill soft">আমাদের পরিচয় ও লক্ষ্য</span>
+<h2>মাটি ও মানুষের সাথে মিশে আছে আমাদের পথচলা</h2>
+<p>কৃষিপ্রেম ও সততার হাত ধরে আমাদের এই উদ্যোগের শুরু। বর্তমান সময়ে খাদ্যে ভেজাল ও অতিরিক্ত কীটনাশকের ব্যবহারের বিপরীতে সাধারণ মানুষের কাছে নিরাপদ ও নির্ভেজাল খাবার পৌঁছে দেওয়াই আমাদের অঙ্গীকার। নওগাঁ ও চাঁপাইনবাবগঞ্জের বাগান থেকে সেরা মানের আম এবং নিজস্ব খামারে প্রাকৃতিক উপায়ে লালিত পশুপাখির মাংস আমরা সরাসরি মানুষের কাছে পৌঁছে দিচ্ছি।</p>
+<ul class="checks">
+<li>শতভাগ সততা ও গুণগত মানের নিশ্চয়তা</li>
+<li>কথা ও কাজে মিল রাখা এবং সঠিক সময়ে সেবা প্রদান</li>
+<li>ইন্ডাস্ট্রিয়াল ফিডমুক্ত প্রাকৃতিকভাবে লালিত খামার</li>
+</ul>
+<a class="link" href="#contact">আমাদের সাথে কথা বলুন →</a>
+</div>
+</div></div></section>
+
+<section id="activities" class="cream"><div class="wrap">
+<div class="center"><span class="pill soft">আমাদের কার্যক্রম</span>
+<h2>বিশুদ্ধতা ও স্বাদের নিখুঁত মেলবন্ধন</h2>
+<p class="sub">নিজস্ব তত্ত্বাবধানে উৎপাদন থেকে শুরু করে প্যাকেজিং পর্যন্ত প্রতিটি ধাপে আমরা সর্বোচ্চ সতর্কতা বজায় রাখি।</p></div>
 <div class="grid">
-<div class="card"><div class="ic">🥭</div><h3>আম</h3><p>নিজেদের বাগানের পাকা, রসালো আম। কোনো কেমিক্যাল ছাড়া, গাছপাকা যত্নে সংগ্রহ করা।</p></div>
-<div class="card"><div class="ic">🍗</div><h3>মাংস</h3><p>খামারে যত্নে পালন করা হাঁস ও দেশি মুরগির মাংস — খাঁটি স্বাদ, নিরাপদ খাবার।</p></div>
-<div class="card"><div class="ic">🌾</div><h3>চাল ও ডাল</h3><p>নিজেদের জমির চাল আর ডাল। মিলের ভেজাল ছাড়া, ঘরের খাবারের মতোই পরিষ্কার।</p></div>
+<div class="card"><div class="top mango">🥭<span class="badge">সিজনাল ও অফ-সিজন</span></div><div class="body">
+<h3>নিরাপদ ও সুস্বাদু আম</h3>
+<p>নওগাঁ ও চাঁপাইনবাবগঞ্জের নিজস্ব লিজ নেওয়া ও চুক্তিভিত্তিক বাগান থেকে আম সংগ্রহ করা হয়। ক্ষতিকর কীটনাশক ও কেমিক্যালমুক্ত রাখতে আমরা বিশেষ নজরদারি বজায় রাখি।</p>
+<ul class="checks"><li>বাগান থেকে সরাসরি সংগ্রহ</li></ul>
+<a class="link" href="#contact">জানতে চান →</a></div></div>
+<div class="card"><div class="top farm">🐄<span class="badge">১০০% প্রাকৃতিক</span></div><div class="body">
+<h3>দেশীয় প্রাকৃতিক খামার</h3>
+<p>গরু, ছাগল, ভেড়া ও রাজহাঁস—আমাদের নিজস্ব খামারে দেশীয় ও প্রাকৃতিক খাবার খাইয়ে লালন-পালন করা হয়। কোনো ইন্ডাস্ট্রিয়াল ফিড বা হরমোন ব্যবহার করা হয় না।</p>
+<ul class="checks"><li>ইন্ডাস্ট্রিয়াল ফিডমুক্ত</li></ul>
+<a class="link" href="#contact">জানতে চান →</a></div></div>
+<div class="card"><div class="top grain">🌾<span class="badge">আগামী পরিকল্পনা</span></div><div class="body">
+<h3>দেশীয় চাল ও ডাল</h3>
+<p>খুব শীঘ্রই আমাদের কার্যক্রমে যুক্ত হতে যাচ্ছে দেশের ঐতিহ্যবাহী বিভিন্ন প্রজাতির চাল, ডাল ও অন্যান্য শস্য।</p>
+<ul class="checks"><li>খাঁটি দেশীয় জাত</li></ul>
+<a class="link" href="#contact">যোগাযোগ →</a></div></div>
 </div>
-</section>
+</div></section>
 
-<section>
-<div class="eyebrow" style="text-align:center">Why Us</div>
-<h2>কেন বেদুইন'স ফার্ম?</h2>
-<p class="sub">তিনটি কথায় আমাদের প্রতিশ্রুতি।</p>
+<section id="features"><div class="wrap">
+<div class="center"><span class="pill soft">আমাদের বিশেষত্ব</span>
+<h2>কেন বেদুইন'স ফার্ম আলাদা?</h2>
+<p class="sub">আমরা শুধু পণ্য সরবরাহ করি না, আমরা আপনার পরিবারের সুস্বাস্থ্য ও আস্থার সম্পর্ক তৈরি করি।</p></div>
 <div class="grid">
-<div class="card"><div class="ic">🛡️</div><h3>নিরাপদ উৎপাদন</h3><p>ক্ষতিকর কেমিক্যাল ও ভেজাল থেকে সম্পূর্ণ মুক্ত উৎপাদন পদ্ধতি।</p></div>
-<div class="card"><div class="ic">🚜</div><h3>সরাসরি খামার থেকে</h3><p>বাগান ও খামার থেকে সরাসরি আপনার কাছে — মাঝখানের খরচ নেই।</p></div>
-<div class="card"><div class="ic">⭐</div><h3>স্বাদ ও মান</h3><p>প্রতিটি পণ্যে দেশীয় স্বাদ আর মানের নিশ্চয়তা, প্রতিবার একই রকম।</p></div>
+<div class="feat"><div class="ic">🛡️</div><h3>স্বাস্থ্য ঝুঁকিমুক্ত খাবার</h3><p>বর্তমান বাজারে ক্ষতিকর বিষ ও কেমিক্যালের বিপরীতে আমরা নিরাপদ দূরত্ব বজায় রেখে সম্পূর্ণ স্বাস্থ্যসম্মত খাবার নিশ্চিত করি, যা বাচ্চাদের জন্যও সম্পূর্ণ নিরাপদ।</p></div>
+<div class="feat"><div class="ic">🤝</div><h3>আন্তরিকতা ও স্বচ্ছতা</h3><p>কেউ চাইলে সরাসরি আমাদের বাগান ও খামার পরিদর্শন করতে পারেন। যেকোনো প্রয়োজনে বা সমস্যায় আমরা তাৎক্ষণিক সেবা প্রদানে অঙ্গীকারবদ্ধ।</p></div>
+<div class="feat"><div class="ic">🌱</div><h3>নিজস্ব তত্ত্বাবধান</h3><p>শুরু থেকে প্যাকেজিং ও মানুষের হাতে পৌঁছানো পর্যন্ত প্রতিটি ধাপ আমরা নিজেরা তদারকি করি, যাতে গুণগত মান সর্বোচ্চ থাকে।</p></div>
 </div>
-</section>
+</div></section>
 
-<section id="order">
-<div class="eyebrow" style="text-align:center">How to Order</div>
-<h2>অর্ডার করবেন যেভাবে</h2>
-<p class="sub">মাত্র তিনটি সহজ ধাপে।</p>
-<div class="grid steps">
-<div class="step"><b class="num">১</b><h3>যোগাযোগ করুন</h3><p>WhatsApp বা ফোনে জানান কোন পণ্য, কতটুকু লাগবে।</p></div>
-<div class="step"><b class="num">২</b><h3>পেমেন্ট করুন</h3><p>বিকাশ, ব্যাংক অথবা ক্যাশ — যেভাবে আপনার সুবিধা।</p></div>
-<div class="step"><b class="num">৩</b><h3>ডেলিভারি নিন</h3><p>সারা দেশে, এমনকি বিদেশেও পৌঁছে দিই ১–৩ দিনের মধ্যে।</p></div>
+<section id="faq" class="grey"><div class="wrap">
+<div class="center"><span class="pill soft">সাধারণ জিজ্ঞাসা</span>
+<h2>আপনার মনে থাকা কিছু প্রশ্নের উত্তর</h2>
+<p class="sub">আমাদের কার্যক্রম ও পণ্যের মান সম্পর্কে বিস্তারিত জেনে নিন</p></div>
+<div class="faq"><h3>পণ্যের গুণগত মান ও নিরাপত্তা কীভাবে নিশ্চিত করা হয়?</h3><p>আমরা শুরু থেকে প্যাকেজিং ও গ্রাহক পর্যন্ত পৌঁছানোর প্রতিটি ধাপ নিজস্ব তত্ত্বাবধানে পরিচালনা করি। কোনো রকম ক্ষতিকর কেমিক্যাল বা ইন্ডাস্ট্রিয়াল ফিড ব্যবহার করা হয় না।</p></div>
+<div class="faq"><h3>বাচ্চাদের জন্য কি এই খাবারগুলো নিরাপদ?</h3><p>আলহামদুলিল্লাহ, আমাদের অধিকাংশ নিয়মিত পরিবার তাদের বাচ্চাদের সুস্বাস্থ্য ও পুষ্টির কথা চিন্তা করেই আমাদের কাছ থেকে খাবার সংগ্রহ করেন।</p></div>
+<div class="faq"><h3>সরাসরি খামার বা বাগান দেখার সুযোগ আছে কি?</h3><p>অবশ্যই! কেউ চাইলে সরাসরি নওগাঁ ও চাঁপাইনবাবগঞ্জে আমাদের বাগান ও খামার পরিদর্শন করতে পারেন। আমাদের দরজা সবসময় উন্মুক্ত।</p></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="center"><span class="pill soft">যোগাযোগ করুন</span>
+<h2>আমাদের সাথে সরাসরি কথা বলুন</h2>
+<p class="sub">আমাদের কার্যক্রম সম্পর্কে আরও জানতে বা যেকোনো পরামর্শের জন্য নিচের মাধ্যমে সরাসরি যোগাযোগ করতে পারেন। সকাল ৮টা থেকে রাত ৮টা পর্যন্ত আমরা আপনার সেবায় নিয়োজিত।</p></div>
+<div class="contact">
+<div>
+<div class="info"><span class="ic">📞</span><span><b>ফোন বা হোয়াটসঅ্যাপ</b><span>০১৮৩২-৯২১১৯৬ (01832921196)</span></span></div>
+<div class="info"><span class="ic">✉️</span><span><b>ইমেইল ঠিকানা</b><span>hafez.sheikh.kamruzzaman@gmail.com</span></span></div>
+<div class="info"><span class="ic">📍</span><span><b>আমাদের অবস্থান</b><span>নওগাঁ ও চাঁপাইনবাবগঞ্জ | মাগুরা</span></span></div>
 </div>
-</section>
-
-<section id="story">
-<div class="story">
-<div class="eyebrow">Our Story</div>
-<h2>আমরা কৃষিকে ভালোবাসি</h2>
-<p>২০০০ সাল থেকে আমাদের এই পথচলা। প্রতিষ্ঠাতা কামরুজ্জামান-এর হাতে শুরু হওয়া ছোট্ট খামার আজ শত শত পরিবারের আস্থার নাম।</p>
-<p>আমাদের বিশ্বাস একটাই — মানুষকে নিরাপদ খাবার দিলে, মানুষের খুশিই আমাদের সবচেয়ে বড় পুঁজি।</p>
-<div class="values"><span>বিশ্বাস</span><span>নিরাপত্তা</span><span>খাঁটি স্বাদ</span></div>
+<form class="form" id="msgForm">
+<h3>বার্তা পাঠান</h3>
+<label>আপনার নাম</label><input id="fName" placeholder="আপনার সম্পূর্ণ নাম লিখুন">
+<label>মোবাইল নম্বর</label><input id="fPhone" placeholder="01XXXXXXXXX">
+<label>বিষয় নির্বাচন করুন</label>
+<select id="fTopic">
+<option>নিরাপদ আম সম্পর্কে জানতে</option>
+<option>প্রাকৃতিক খামারের মাংস সম্পর্কে জানতে</option>
+<option>চাল ও ডাল সম্পর্কে জানতে</option>
+<option>বাগান পরিদর্শন বা সাধারণ জিজ্ঞাসা</option>
+</select>
+<label>আপনার বার্তা</label><textarea id="fMsg" placeholder="আপনার প্রশ্ন বা মতামত লিখুন..."></textarea>
+<button class="btn green" type="submit">বার্তা পাঠান</button>
+</form>
 </div>
-</section>
+</div></section>
 
-<section id="faq">
-<div class="eyebrow" style="text-align:center">FAQ</div>
-<h2>প্রশ্নোত্তর</h2>
-<p class="sub">সাধারণ কিছু প্রশ্নের উত্তর।</p>
-<details><summary>ডেলিভারি পেতে কতদিন লাগে?</summary><p>সাধারণত ১–৩ দিনের মধ্যে সারা দেশে ডেলিভারি পৌঁছে যায়।</p></details>
-<details><summary>বিদেশে কি ডেলিভারি হয়?</summary><p>হ্যাঁ, প্রবাসী ভাই-বোনদের জন্য বিদেশেও পাঠানোর ব্যবস্থা আছে। বিস্তারিত জানতে WhatsApp-এ যোগাযোগ করুন।</p></details>
-<details><summary>পেমেন্ট কিভাবে করব?</summary><p>বিকাশ, ব্যাংক ট্রান্সফার অথবা ক্যাশ — তিনভাবেই পেমেন্ট করা যায়।</p></details>
-<details><summary>পণ্য কি সত্যিই কেমিক্যালমুক্ত?</summary><p>হ্যাঁ। আমরা নিজেদের বাগান ও খামারে নিরাপদ পদ্ধতিতে উৎপাদন করি, ক্ষতিকর কেমিক্যাল ব্যবহার করি না।</p></details>
-<details><summary>অর্ডার করতে কোথায় যোগাযোগ করব?</summary><p>WhatsApp বা ফোনে ০১৮৩২-৯২১১৯৬ নম্বরে, সকাল ৮টা থেকে রাত ৮টা পর্যন্ত।</p></details>
-</section>
-
-<section id="contact" class="contact">
-<div class="eyebrow">Contact</div>
-<h2>যোগাযোগ করুন</h2>
-<p class="sub">অর্ডার বা যেকোনো তথ্যের জন্য আমরা আছি।</p>
-<div class="box">
-<p>📞 ফোন / WhatsApp: <a href="tel:+8801832921196"><b>০১৮৩২-৯২১১৯৬</b></a></p>
-<p>✉️ ইমেইল: <a href="mailto:hafez.sheikh.kamruzzaman@gmail.com">hafez.sheikh.kamruzzaman@gmail.com</a></p>
-<p>📍 নওগাঁ ও চাঁপাইনবাবগঞ্জ, বাংলাদেশ</p>
-<p style="margin:20px 0 0"><a class="btn" href="https://wa.me/8801832921196">WhatsApp-এ মেসেজ করুন</a></p>
-</div>
-</section>
-</div>
-
-<footer>© বেদুইন'স ফার্ম — নিরাপদ ও খাঁটি দেশীয় খাবার। আপনার খুশি আমাদের পুঁজি।</footer>
+<footer>
+<p class="logo">🌾 বেদুইন'স ফার্ম</p>
+<p>আপনার খুশি আমাদের পুঁজি</p>
+<p><a href="#contact">ফেসবুক পেজ</a> &nbsp;•&nbsp; <a href="https://wa.me/8801832921196">হোয়াটসঅ্যাপ: 01832921196</a></p>
+<p>© ২০২৬ বেদুইন'স ফার্ম। সর্বস্বত্ব সংরক্ষিত।</p>
+<p>উদ্যোক্তা: কামরুজ্জামান</p>
+</footer>
+<script>
+document.getElementById('msgForm').addEventListener('submit',function(e){
+e.preventDefault();
+var t='আসসালামু আলাইকুম, আমি '+document.getElementById('fName').value+' ('+document.getElementById('fPhone').value+')। বিষয়: '+document.getElementById('fTopic').value+'। '+document.getElementById('fMsg').value;
+window.open('https://wa.me/8801832921196?text='+encodeURIComponent(t),'_blank');
+});
+</script>
 </body>
 </html>
